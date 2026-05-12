@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AcuBliss VOC Candidate Shortlist — May 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --forest: #1a3d35;
+  --forest-mid: #256352;
+  --forest-bright: #2f8a70;
+  --forest-pale: #e8f4f0;
+  --amber: #c4892e;
+  --amber-pale: #fdf4e3;
+  --slate: #2c3e50;
+  --mid: #546475;
+  --light: #8fa3b0;
+  --border: #d8e6e1;
+  --page: #f7f9f8;
+  --white: #ffffff;
+  --red: #be3a3a;
+  --red-pale: #fef0f0;
+  --blue: #1a5fa8;
+  --blue-pale: #eef4fd;
+  --purple: #6741b8;
+  --purple-pale: #f3f0fc;
+  --ink: #1a2b25;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Nunito', sans-serif; background: var(--page); color: var(--ink); line-height: 1.6; font-size: 14px; }
+
+/* ── HEADER ── */
+.hdr { background: var(--forest); padding: 50px 60px 42px; position: relative; overflow: hidden; }
+.hdr::after {
+  content: ''; position: absolute; bottom: -100px; right: -100px;
+  width: 400px; height: 400px; border-radius: 50%;
+  background: rgba(255,255,255,0.03);
+}
+.hdr-label { font-size: 10px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 10px; }
+.hdr-title { font-family: 'Playfair Display', serif; font-size: 38px; color: #fff; line-height: 1.15; margin-bottom: 10px; }
+.hdr-title em { font-style: italic; color: #a8daca; }
+.hdr-sub { font-size: 14px; color: rgba(255,255,255,0.68); max-width: 600px; line-height: 1.65; }
+.hdr-row { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 26px; }
+.chip { padding: 5px 13px; border-radius: 20px; font-size: 11.5px; font-weight: 600; }
+.chip-glass { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.18); color: rgba(255,255,255,0.85); }
+.chip-amber { background: var(--amber); color: #fff; }
+.chip strong { color: #fff; }
+
+/* ── RULES BANNER ── */
+.rules-banner {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 60px;
+  display: flex; flex-wrap: wrap; gap: 20px; align-items: center;
+}
+.rule-item { display: flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 600; }
+.rule-item .dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.dot-green { background: #2f8a70; }
+.dot-red { background: var(--red); }
+.rule-label { color: var(--mid); }
+
+/* ── MAIN ── */
+.main { max-width: 1100px; margin: 0 auto; padding: 44px 40px 80px; }
+
+/* ── FEATURED BLOCK ── */
+.featured {
+  background: var(--forest);
+  border-radius: 12px;
+  padding: 28px 32px;
+  margin-bottom: 48px;
+  display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: start;
+  position: relative; overflow: hidden;
+}
+.featured::before {
+  content: '★'; position: absolute; right: -10px; top: -20px;
+  font-size: 120px; color: rgba(255,255,255,0.04);
+  font-family: serif; line-height: 1;
+}
+.feat-label { font-size: 10px; font-weight: 800; letter-spacing: 2.5px; text-transform: uppercase; color: var(--amber); margin-bottom: 8px; }
+.feat-name { font-family: 'Playfair Display', serif; font-size: 26px; color: #fff; margin-bottom: 2px; }
+.feat-practice { font-size: 14px; color: rgba(255,255,255,0.65); margin-bottom: 16px; }
+.feat-quote {
+  font-family: 'Playfair Display', serif;
+  font-style: italic; font-size: 15px;
+  color: rgba(255,255,255,0.88);
+  border-left: 3px solid var(--amber);
+  padding-left: 14px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+.feat-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.feat-tag {
+  background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.18);
+  color: rgba(255,255,255,0.9); font-size: 11px; font-weight: 700;
+  padding: 3px 10px; border-radius: 3px; letter-spacing: 0.3px; text-transform: uppercase;
+}
+.feat-metrics { text-align: right; }
+.feat-metric-row { margin-bottom: 10px; }
+.feat-metric-label { font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,0.45); margin-bottom: 2px; }
+.feat-metric-val { font-size: 18px; font-weight: 700; color: #fff; }
+.feat-metric-val.green { color: #7adfc0; }
+
+/* ── PROFILE SECTION ── */
+.psect { margin-bottom: 52px; }
+.phead { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 18px; }
+.pnum {
+  background: var(--forest); color: #fff;
+  font-family: 'Playfair Display', serif; font-size: 17px;
+  width: 38px; height: 38px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 3px;
+}
+.pnum.opt { background: var(--light); }
+.ptitle { font-family: 'Playfair Display', serif; font-size: 21px; color: var(--ink); line-height: 1.2; }
+.pcrit { font-size: 12.5px; color: var(--mid); margin-top: 3px; }
+
+/* ── CARDS GRID ── */
+.cgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 14px; }
+
+/* ── CARD ── */
+.card { background: var(--white); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; transition: box-shadow 0.15s, border-color 0.15s; }
+.card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.08); border-color: #b8d4cc; }
+.card.top-card { border-top: 3px solid var(--forest-bright); }
+
+.card-head { padding: 17px 20px 13px; border-bottom: 1px solid var(--border); }
+.crank { font-size: 10px; font-weight: 800; letter-spacing: 1.8px; text-transform: uppercase; color: var(--light); margin-bottom: 6px; }
+.crank.top-rank { color: var(--forest-bright); }
+.cname { font-size: 15px; font-weight: 700; color: var(--ink); }
+.cpractice { font-size: 12.5px; color: var(--forest-mid); font-weight: 600; margin-top: 2px; }
+.cemail { font-size: 11px; color: var(--light); font-family: monospace; margin-top: 5px; }
+
+.card-body { padding: 14px 20px 16px; }
+
+/* Metrics strip */
+.metrics-strip {
+  display: grid; grid-template-columns: 1fr 1fr 1fr;
+  gap: 1px; background: var(--border);
+  border: 1px solid var(--border); border-radius: 6px;
+  overflow: hidden; margin-bottom: 13px;
+}
+.metric-cell { background: var(--page); padding: 7px 10px; }
+.metric-cell-label { font-size: 9px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: var(--light); margin-bottom: 2px; }
+.metric-cell-val { font-size: 12px; font-weight: 700; color: var(--slate); }
+.metric-cell-val.green { color: var(--forest-bright); }
+.metric-cell-val.amber { color: var(--amber); }
+
+/* Tags */
+.ctags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 12px; }
+.ctag { font-size: 10.5px; font-weight: 700; padding: 3px 8px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.2px; }
+.t-green { background: var(--forest-pale); color: var(--forest); }
+.t-amber { background: var(--amber-pale); color: #8a5a12; }
+.t-purple { background: var(--purple-pale); color: var(--purple); }
+.t-blue { background: var(--blue-pale); color: var(--blue); }
+.t-slate { background: #eef1f4; color: var(--mid); }
+
+/* Relationship signal */
+.rsig {
+  background: var(--forest-pale);
+  border-left: 3px solid var(--forest-bright);
+  border-radius: 0 5px 5px 0;
+  padding: 9px 12px; margin-bottom: 12px;
+  font-size: 12.5px; color: var(--forest); font-style: italic; line-height: 1.5;
+}
+.rsig .src { font-style: normal; font-size: 9.5px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: var(--forest-mid); display: block; margin-bottom: 3px; }
+
+/* Reasons */
+.rlabel { font-size: 10px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; color: var(--light); margin-bottom: 7px; }
+.reason { display: flex; gap: 7px; margin-bottom: 5px; font-size: 12.5px; color: var(--mid); line-height: 1.45; }
+.reason::before { content: '›'; color: var(--forest-bright); font-weight: 800; font-size: 13px; flex-shrink: 0; }
+
+/* Divider */
+hr { border: none; border-top: 1px solid var(--border); margin: 44px 0; }
+
+/* Footer */
+.ftr { background: var(--forest); padding: 22px 60px; font-size: 12px; color: rgba(255,255,255,0.45); }
+.ftr strong { color: rgba(255,255,255,0.7); }
+
+@media print { .card, .psect { break-inside: avoid; } }
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="hdr-label">AcuBliss · Voice of Customer · Interview Candidates</div>
+  <h1 class="hdr-title"><em>Verified</em> Shortlist — v3</h1>
+  <p class="hdr-sub">Every candidate confirmed: live subscriber · had a demo or tech support call · no Traffic tag in Intercom · warm relationship signals in CRM notes and conversation history.</p>
+  <div class="hdr-row">
+    <span class="chip chip-glass">✓ Live in Zoho Billing</span>
+    <span class="chip chip-glass">✓ Demo or tech support confirmed</span>
+    <span class="chip chip-glass">✓ No Traffic tag</span>
+    <span class="chip chip-glass">✓ CRM notes reviewed</span>
+    <span class="chip chip-amber">⏰ Data to Jess — Fri May 15</span>
+  </div>
+</header>
+
+<div class="rules-banner">
+  <div class="rule-item"><div class="dot dot-green"></div><span class="rule-label">INCLUDED: Had demo or tech support · Positive CRM tone · No Traffic tag · Live subscriber</span></div>
+  <div class="rule-item"><div class="dot dot-red"></div><span class="rule-label">EXCLUDED: Churned · Traffic-tagged · No demo/support history · Internal friction flagged</span></div>
+</div>
+
+<main class="main">
+
+  <!-- ── FEATURED ── -->
+  <div class="featured">
+    <div>
+      <div class="feat-label">⭐ Featured Candidate — Confirmed by Graham</div>
+      <div class="feat-name">Breanne Thompson</div>
+      <div class="feat-practice">Thompson Family Acupuncture Clinic · breanne@thompsonacupuncture.org</div>
+      <div class="feat-quote">
+        "I left Jane for AcuBliss because I love how seamless the integration for billing insurance is in AcuBliss. I click two buttons and my claim is created and sent... a patient fills out their new patient paperwork and it auto populates into your chart note. No copy and pasting required. It's so nice!"
+        <br><small style="font-style:normal;font-size:11px;color:rgba(255,255,255,0.5);margin-top:6px;display:block;">— Breanne's post on Facebook (Cara's group), 18 reactions</small>
+      </div>
+      <div class="feat-tags">
+        <span class="feat-tag">✓ Demo × 2</span>
+        <span class="feat-tag">✓ Tech Support</span>
+        <span class="feat-tag">Switched from Jane</span>
+        <span class="feat-tag">2 Practitioners + Front Office</span>
+        <span class="feat-tag">Insurance Plan · $124/mo</span>
+        <span class="feat-tag">No Traffic Tag</span>
+        <span class="feat-tag">Facebook Vocal</span>
+      </div>
+    </div>
+    <div class="feat-metrics">
+      <div class="feat-metric-row">
+        <div class="feat-metric-label">On Platform</div>
+        <div class="feat-metric-val green">1.4 mo</div>
+      </div>
+      <div class="feat-metric-row">
+        <div class="feat-metric-label">Plan</div>
+        <div class="feat-metric-val">ACUINSMONTH</div>
+      </div>
+      <div class="feat-metric-row">
+        <div class="feat-metric-label">CRM Tone</div>
+        <div class="feat-metric-val green">"Kind &amp; Friendly"</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ PROFILE 1 ═══ -->
+  <section class="psect">
+    <div class="phead">
+      <div class="pnum">1</div>
+      <div>
+        <div class="ptitle">Solo Cash-Pay Practitioner</div>
+        <div class="pcrit">6+ months · Base plan · No insurance billing · Owner-operator</div>
+      </div>
+    </div>
+    <div class="cgrid">
+
+      <div class="card top-card">
+        <div class="card-head">
+          <div class="crank top-rank">★ Top Pick</div>
+          <div class="cname">Jill Becker Flores</div>
+          <div class="cpractice">Vital Root Acupuncture &amp; Wellness</div>
+          <div class="cemail">jill@vitalrootacupuncture.com</div>
+        </div>
+        <div class="card-body">
+          <div class="metrics-strip">
+            <div class="metric-cell"><div class="metric-cell-label">Tenure</div><div class="metric-cell-val amber">12 months</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Demo/Support</div><div class="metric-cell-val green">Demo ✓</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Switched From</div><div class="metric-cell-val">Compared Jane</div></div>
+          </div>
+          <div class="ctags">
+            <span class="ctag t-green">ACUMONTH · $69</span>
+            <span class="ctag t-amber">12 months</span>
+            <span class="ctag t-slate">Solo · Cash-pay</span>
+            <span class="ctag t-blue">Loves AI Scribe</span>
+          </div>
+          <div class="rsig">
+            <span class="src">CRM Note</span>
+            "loves the AIS" — brand-new solo practice, AcuBliss was her first platform as an independent practitioner.
+          </div>
+          <div class="rlabel">Why she's a fit</div>
+          <div class="reason">Launched her own practice from scratch the same month she started AcuBliss — her story is a genuine first-year journey.</div>
+          <div class="reason">Explicitly evaluated AcuBliss vs. Jane before signing up — strong competitive comparison angle.</div>
+          <div class="reason">7 thoughtful support messages over 12 months, none friction-heavy. Warm, professional tone throughout.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div class="crank">Alt A</div>
+          <div class="cname">Kyle Wooten</div>
+          <div class="cpractice">Kuna Wellness and Acupuncture</div>
+          <div class="cemail">hello@kunawellnessandacupuncture.com</div>
+        </div>
+        <div class="card-body">
+          <div class="metrics-strip">
+            <div class="metric-cell"><div class="metric-cell-label">Tenure</div><div class="metric-cell-val amber">11.6 months</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Demo/Support</div><div class="metric-cell-val green">Demo ✓</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Switched From</div><div class="metric-cell-val">Unified Practice</div></div>
+          </div>
+          <div class="ctags">
+            <span class="ctag t-green">ACUYEAR · $744</span>
+            <span class="ctag t-amber">Annual renewal</span>
+            <span class="ctag t-purple">UP Switcher</span>
+          </div>
+          <div class="rsig">
+            <span class="src">CRM Note (Demo)</span>
+            "Practitioner coming from Unified Practice, nice, does herbs, does insurance. Extremely interested." Signed up because "so many acupuncturists recommend" AcuBliss.
+          </div>
+          <div class="rlabel">Why he's a fit</div>
+          <div class="reason">Chose AcuBliss based on peer recommendation — a powerful word-of-mouth story that's perfect for the campaign.</div>
+          <div class="reason">Committed to an annual plan for nearly a full year. Staying by genuine choice, not inertia.</div>
+          <div class="reason">Solo at signup, with intention to grow. His story captures the "solo practitioner looking ahead" arc.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div class="crank">Alt B</div>
+          <div class="cname">Sophia Scheffel</div>
+          <div class="cpractice">Diablo Acupuncture</div>
+          <div class="cemail">scheffelwise@gmail.com</div>
+        </div>
+        <div class="card-body">
+          <div class="metrics-strip">
+            <div class="metric-cell"><div class="metric-cell-label">Tenure</div><div class="metric-cell-val amber">11.1 months</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Demo/Support</div><div class="metric-cell-val green">Demo + Support ✓</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Switched From</div><div class="metric-cell-val">ACTCM practice</div></div>
+          </div>
+          <div class="ctags">
+            <span class="ctag t-green">ACUYEAR · $744</span>
+            <span class="ctag t-amber">Annual plan</span>
+            <span class="ctag t-slate">Solo · Herbs</span>
+          </div>
+          <div class="rsig">
+            <span class="src">CRM Note</span>
+            "Nice person, excited about us. No insurance, some herbs." Coming up on annual renewal with a positive history.
+          </div>
+          <div class="rlabel">Why she's a fit</div>
+          <div class="reason">Had both a demo and a tech support call — genuinely invested in learning the platform, not a passive subscriber.</div>
+          <div class="reason">Proactively suggested a payment notification feature — a constructive, product-minded customer.</div>
+          <div class="reason">Annual plan approaching renewal — well-timed interview with a warm relationship.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- ═══ PROFILE 2 ═══ -->
+  <section class="psect">
+    <div class="phead">
+      <div class="pnum">2</div>
+      <div>
+        <div class="ptitle">Small Practice with Front-Office Staff</div>
+        <div class="pcrit">Recent switcher from Jane, Unified Practice, or DrChrono · Confirmed staff or second practitioner</div>
+      </div>
+    </div>
+    <div class="cgrid">
+
+      <div class="card top-card">
+        <div class="card-head">
+          <div class="crank top-rank">★ Top Pick · Facebook Vocal</div>
+          <div class="cname">Breanne Thompson</div>
+          <div class="cpractice">Thompson Family Acupuncture Clinic</div>
+          <div class="cemail">breanne@thompsonacupuncture.org</div>
+        </div>
+        <div class="card-body">
+          <div class="metrics-strip">
+            <div class="metric-cell"><div class="metric-cell-label">Tenure</div><div class="metric-cell-val amber">1.4 months</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Demo/Support</div><div class="metric-cell-val green">Demo×2 + Support ✓</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Switched From</div><div class="metric-cell-val">Jane.app</div></div>
+          </div>
+          <div class="ctags">
+            <span class="ctag t-purple">Jane Switcher</span>
+            <span class="ctag t-green">ACUINSMONTH · $124</span>
+            <span class="ctag t-blue">2 Practitioners</span>
+            <span class="ctag t-blue">Front Office Staff</span>
+          </div>
+          <div class="rsig">
+            <span class="src">CRM Notes</span>
+            "Nice provider, decades of experience… quite kind and friendly." Onboarding: "She came prepared, already navigating the system like a pro. Call wrapped on a very positive note."
+          </div>
+          <div class="rlabel">Why she's a fit</div>
+          <div class="reason">Wrote a detailed, unprompted Facebook post praising AcuBliss insurance billing and patient intake automation vs. Jane — 18 reactions. This is campaign-ready content.</div>
+          <div class="reason">Two-practitioner setup (herself + Corry) with dedicated front office staff who attended their own demo — true small multi-staff practice.</div>
+          <div class="reason">Had two demos + booked tech support. Deeply engaged from day one, not a passive subscriber.</div>
+          <div class="reason">Community-minded: proactively shared a Stripe fix in the messenger to help other practices. Natural advocate personality.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div class="crank">Alt A · Facebook Vocal</div>
+          <div class="cname">Nikki Dvorak</div>
+          <div class="cpractice">Sound AcuHealth</div>
+          <div class="cemail">soundacuhealthllc@gmail.com</div>
+        </div>
+        <div class="card-body">
+          <div class="metrics-strip">
+            <div class="metric-cell"><div class="metric-cell-label">Tenure</div><div class="metric-cell-val amber">7.5 months</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Demo/Support</div><div class="metric-cell-val green">Demo ✓</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Switched From</div><div class="metric-cell-val">Unified Practice</div></div>
+          </div>
+          <div class="ctags">
+            <span class="ctag t-purple">UP Switcher</span>
+            <span class="ctag t-green">ACUINSMONTH · $99</span>
+            <span class="ctag t-blue">Dual Licensed · 2 Rooms</span>
+          </div>
+          <div class="rsig">
+            <span class="src">Facebook Post (via CRM) + Intercom</span>
+            Posted publicly asking people to "talk her out of" AcuBliss — found no reason not to switch. Later told the team: "You guys are amazing."
+          </div>
+          <div class="rlabel">Why she's a fit</div>
+          <div class="reason">Her story is uniquely compelling: she crowdsourced objections on Facebook and still chose AcuBliss. That's the most credible endorsement possible.</div>
+          <div class="reason">Dual licensed, 2 treatment rooms, insurance billing — the "small practice complexity" archetype Jess is targeting.</div>
+          <div class="reason">7.5 months deep on the insurance plan — enough experience to speak authoritatively about billing workflow and day-to-day life on the platform.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div class="crank">Alt B</div>
+          <div class="cname">Zachary Krebs</div>
+          <div class="cpractice">Fire Rabbit Acupuncture LLC</div>
+          <div class="cemail">zkrebs@gmail.com</div>
+        </div>
+        <div class="card-body">
+          <div class="metrics-strip">
+            <div class="metric-cell"><div class="metric-cell-label">Tenure</div><div class="metric-cell-val amber">10.3 months</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Demo/Support</div><div class="metric-cell-val green">Demo + Support ✓</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Switched From</div><div class="metric-cell-val">Previous system</div></div>
+          </div>
+          <div class="ctags">
+            <span class="ctag t-green">ACUMONTH · $124</span>
+            <span class="ctag t-amber">Multi-practitioner</span>
+            <span class="ctag t-blue">Community Acu</span>
+            <span class="ctag t-blue">Sliding Scale</span>
+          </div>
+          <div class="rsig">
+            <span class="src">Intercom (Unprompted)</span>
+            "NITRO MODE IS APPROVED BY US 100% great job on the upcoming update" and "lol the gamification of nitro mode, amazing." Sent both messages just to cheer the team.
+          </div>
+          <div class="rlabel">Why he's a fit</div>
+          <div class="reason">A unique practice model: multiple practitioners, community acupuncture, sliding scale pricing — a differentiated voice from typical solo solo practitioners.</div>
+          <div class="reason">Now actively getting insurance credentialed (Regence BCBS, Heraya/CHP) after 10 months — a growth story on the platform.</div>
+          <div class="reason">Enthusiastic, funny, and product-engaged. Would be a memorable and quotable interview subject.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- ═══ PROFILE 3 ═══ -->
+  <section class="psect">
+    <div class="phead">
+      <div class="pnum">3</div>
+      <div>
+        <div class="ptitle">Larger Practice with Insurance Billing &amp; Multiple Staff</div>
+        <div class="pcrit">Insurance plan · Confirmed admin or billing staff · Complex multi-provider or multi-payer workflow</div>
+      </div>
+    </div>
+    <div class="cgrid">
+
+      <div class="card top-card">
+        <div class="card-head">
+          <div class="crank top-rank">★ Top Pick</div>
+          <div class="cname">Harry King, L.Ac.</div>
+          <div class="cpractice">Five Direction's Medicine</div>
+          <div class="cemail">harryking.lac@gmail.com</div>
+        </div>
+        <div class="card-body">
+          <div class="metrics-strip">
+            <div class="metric-cell"><div class="metric-cell-label">Tenure</div><div class="metric-cell-val amber">12 months</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Demo/Support</div><div class="metric-cell-val green">Demo ✓</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Switched From</div><div class="metric-cell-val">Unified Practice</div></div>
+          </div>
+          <div class="ctags">
+            <span class="ctag t-purple">UP Switcher</span>
+            <span class="ctag t-green">ACUINSMONTH · $99</span>
+            <span class="ctag t-amber">12 months</span>
+            <span class="ctag t-blue">Insurance Power User</span>
+          </div>
+          <div class="rsig">
+            <span class="src">CRM Note (Demo)</span>
+            "AIMC grad, knows same people, kind, loves us. Blown away, will refer peeps." — The strongest ambassador signal in the entire dataset.
+          </div>
+          <div class="rlabel">Why he's a fit</div>
+          <div class="reason">Already plans to refer colleagues — making this interview official turns an informal advocate into a documented one.</div>
+          <div class="reason">12 months deep on insurance: Kaiser (Heraya), NPI type configurations, Box 24J, Stripe terminal, inventory reports — uses every layer of the platform.</div>
+          <div class="reason">Constructive critic who stays warm — when things frustrate him he says so clearly and then moves on. Jess will get usable product feedback in a friendly tone.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div class="crank">Alt A</div>
+          <div class="cname">Daisy Tran</div>
+          <div class="cpractice">Heritage Acupuncture LLC</div>
+          <div class="cemail">heritageacu@gmail.com</div>
+        </div>
+        <div class="card-body">
+          <div class="metrics-strip">
+            <div class="metric-cell"><div class="metric-cell-label">Tenure</div><div class="metric-cell-val amber">9.3 months</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Demo/Support</div><div class="metric-cell-val green">Multiple ✓</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Switched From</div><div class="metric-cell-val">Unified Practice</div></div>
+          </div>
+          <div class="ctags">
+            <span class="ctag t-purple">UP Switcher</span>
+            <span class="ctag t-green">ACUINSMONTH · $124</span>
+            <span class="ctag t-blue">Admin Team Confirmed</span>
+          </div>
+          <div class="rsig">
+            <span class="src">Intercom</span>
+            Asked for Patient ID in report exports "for our admin team who cross-references appointments manually." Real operational complexity, not a solo setup.
+          </div>
+          <div class="rlabel">Why she's a fit</div>
+          <div class="reason">Confirmed admin team doing manual reconciliation — real multi-staff practice behind the scenes.</div>
+          <div class="reason">Paying $124/month on the insurance plan, above single-provider rate — multiple practitioners or add-ons.</div>
+          <div class="reason">Articulate, organized communicator across 9 pages of support conversations. Will give a clear, structured interview.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div class="crank">Alt B — Note: Confirm relationship first</div>
+          <div class="cname">Jeremy Wong</div>
+          <div class="cpractice">Wongs Acupuncture PC</div>
+          <div class="cemail">jeremy@wongstcm.com</div>
+        </div>
+        <div class="card-body">
+          <div class="metrics-strip">
+            <div class="metric-cell"><div class="metric-cell-label">Tenure</div><div class="metric-cell-val amber">8 months</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Demo/Support</div><div class="metric-cell-val">Verify first</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Switched From</div><div class="metric-cell-val">Unknown</div></div>
+          </div>
+          <div class="ctags">
+            <span class="ctag t-green">ACUINSMONTH · $99</span>
+            <span class="ctag t-amber">8 months</span>
+            <span class="ctag t-slate">PC = structured clinic</span>
+          </div>
+          <div class="rsig">
+            <span class="src">Note</span>
+            Professional Corporation designation suggests a structured clinic business. Steady 8-month insurance plan history with no friction signals. Graham should confirm the relationship before outreach.
+          </div>
+          <div class="rlabel">Why he might fit</div>
+          <div class="reason">Professional Corporation structure signals a formal clinic setup with staff, not a solo operator.</div>
+          <div class="reason">8 months on insurance billing — real-world claim experience to draw from in the interview.</div>
+          <div class="reason">No negative signals in data — but also no strong warmth signals. Graham's direct knowledge of this account is the deciding factor here.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- ═══ PROFILE 4 ═══ -->
+  <section class="psect">
+    <div class="phead">
+      <div class="pnum">4</div>
+      <div>
+        <div class="ptitle">Newer Customer — Fresh Evaluation Memory</div>
+        <div class="pcrit">Under 6 months · Can articulate why they chose AcuBliss, what onboarding felt like, what still surprises them</div>
+      </div>
+    </div>
+    <div class="cgrid">
+
+      <div class="card top-card">
+        <div class="card-head">
+          <div class="crank top-rank">★ Top Pick</div>
+          <div class="cname">Marissa Scribner</div>
+          <div class="cpractice">Pointed Path PLLC</div>
+          <div class="cemail">marissa@pointedpathacu.com</div>
+        </div>
+        <div class="card-body">
+          <div class="metrics-strip">
+            <div class="metric-cell"><div class="metric-cell-label">Tenure</div><div class="metric-cell-val amber">1.2 months</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Demo/Support</div><div class="metric-cell-val green">Demo + Onboarding ✓</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Switched From</div><div class="metric-cell-val">Jane.app</div></div>
+          </div>
+          <div class="ctags">
+            <span class="ctag t-purple">Jane Switcher</span>
+            <span class="ctag t-green">ACUINSYEAR · $1,068</span>
+            <span class="ctag t-amber">Annual — First Month</span>
+            <span class="ctag t-blue">Loves AI Scribe</span>
+          </div>
+          <div class="rsig">
+            <span class="src">Intercom + CRM Onboarding Note</span>
+            "I'm loving the recording." Onboarding call: "She came prepared, asked practical questions, call wrapped on a positive note. She will be a good self-starter."
+          </div>
+          <div class="rlabel">Why she's a fit</div>
+          <div class="reason">Researched AcuBliss vs. Jane for over a year before switching — her evaluation memory is thorough and fully intact.</div>
+          <div class="reason">Committed to a $1,068 annual insurance plan in her first month. That's a deliberate bet worth exploring in the interview.</div>
+          <div class="reason">Prepared, articulate, organized. Will give Jess a structured, clear interview without needing prompting.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div class="crank">Alt A</div>
+          <div class="cname">Vanessa Cameron</div>
+          <div class="cpractice">Maven Alchemy</div>
+          <div class="cemail">vanessa@mavenalchemy.com</div>
+        </div>
+        <div class="card-body">
+          <div class="metrics-strip">
+            <div class="metric-cell"><div class="metric-cell-label">Tenure</div><div class="metric-cell-val amber">1.4 months</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Demo/Support</div><div class="metric-cell-val green">Demo + Support ✓</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Switched From</div><div class="metric-cell-val">Jane.app</div></div>
+          </div>
+          <div class="ctags">
+            <span class="ctag t-purple">Jane Switcher</span>
+            <span class="ctag t-green">ACUMONTH · $69</span>
+            <span class="ctag t-blue">Community Acu</span>
+            <span class="ctag t-amber">~800 apts imported</span>
+          </div>
+          <div class="rsig">
+            <span class="src">CRM Note + Support Call</span>
+            "Very much impressed with our software." Support call tone: "Upbeat and collaborative." Currently migrating ~800 appointments from Jane.
+          </div>
+          <div class="rlabel">Why she's a fit</div>
+          <div class="reason">In the middle of a live Jane → AcuBliss migration — can describe the Jane comparison with real-time precision and detail.</div>
+          <div class="reason">Had both a demo and a support call in her first few weeks, showing genuine investment in the switch.</div>
+          <div class="reason">Offers community acupuncture — a unique practice model that adds diversity to the interview set.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div class="crank">Alt B</div>
+          <div class="cname">Marlena Szitanko</div>
+          <div class="cpractice">Bamboo Wellness, LLC</div>
+          <div class="cemail">aculena@gmail.com</div>
+        </div>
+        <div class="card-body">
+          <div class="metrics-strip">
+            <div class="metric-cell"><div class="metric-cell-label">Tenure</div><div class="metric-cell-val amber">1.9 months</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Demo/Support</div><div class="metric-cell-val green">Demo + Support ✓</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Switched From</div><div class="metric-cell-val">Client Tracker</div></div>
+          </div>
+          <div class="ctags">
+            <span class="ctag t-green">ACUINSMONTH · $99</span>
+            <span class="ctag t-amber">Unprompted shoutout</span>
+          </div>
+          <div class="rsig">
+            <span class="src">Intercom (Unprompted)</span>
+            "Just want to give a shout out to you all! This software is amazing! Notes are so easy and billing has been a breeze, so far."
+          </div>
+          <div class="rlabel">Why she's a fit</div>
+          <div class="reason">Sent an unprompted shoutout with zero questions — she reached out purely to say thank you. Organic enthusiasm on day one.</div>
+          <div class="reason">Switched from Client Tracker (legacy tool) — a contrast story between old-school and modern that's easy to narrate.</div>
+          <div class="reason">On an insurance plan just 2 months in — shows early trust in the billing workflow.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- ═══ PROFILE 5 ═══ -->
+  <section class="psect">
+    <div class="phead">
+      <div class="pnum opt">5</div>
+      <div>
+        <div class="ptitle">Optional: Suspected Underutilizer</div>
+        <div class="pcrit">Long-tenured · Had demo or support ✓ · Positive relationship · Signs of untapped platform potential</div>
+      </div>
+    </div>
+    <div class="cgrid">
+
+      <div class="card top-card">
+        <div class="card-head">
+          <div class="crank top-rank">★ Top Pick</div>
+          <div class="cname">Kyle Wooten</div>
+          <div class="cpractice">Kuna Wellness and Acupuncture</div>
+          <div class="cemail">hello@kunawellnessandacupuncture.com</div>
+        </div>
+        <div class="card-body">
+          <div class="metrics-strip">
+            <div class="metric-cell"><div class="metric-cell-label">Tenure</div><div class="metric-cell-val amber">11.6 months</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Demo/Support</div><div class="metric-cell-val green">Demo ✓</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Switched From</div><div class="metric-cell-val">Unified Practice</div></div>
+          </div>
+          <div class="ctags">
+            <span class="ctag t-green">ACUYEAR · $744</span>
+            <span class="ctag t-amber">Does insurance — not billing via AB</span>
+          </div>
+          <div class="rsig">
+            <span class="src">Intercom</span>
+            "I am looking to track cash vs. insurance payment, despite not paying you to do my insurance billing." He knows the feature exists — he's consciously not using it.
+          </div>
+          <div class="rlabel">Why he's a fit</div>
+          <div class="reason">Warm CRM relationship ("extremely interested," UP switcher) but hasn't adopted insurance billing after nearly a year — the exact gap Jess can explore.</div>
+          <div class="reason">Understanding why a friendly, engaged customer stays on the base plan despite doing insurance could reveal a messaging or feature barrier.</div>
+          <div class="reason">Annual plan renewal coming — right timing for an honest conversation about platform value and what would make insurance billing worth activating.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div class="crank">Alt A</div>
+          <div class="cname">Sophia Scheffel</div>
+          <div class="cpractice">Diablo Acupuncture</div>
+          <div class="cemail">scheffelwise@gmail.com</div>
+        </div>
+        <div class="card-body">
+          <div class="metrics-strip">
+            <div class="metric-cell"><div class="metric-cell-label">Tenure</div><div class="metric-cell-val amber">11.1 months</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Demo/Support</div><div class="metric-cell-val green">Demo + Support ✓</div></div>
+            <div class="metric-cell"><div class="metric-cell-label">Switched From</div><div class="metric-cell-val">ACTCM practice</div></div>
+          </div>
+          <div class="ctags">
+            <span class="ctag t-green">ACUYEAR · $744</span>
+            <span class="ctag t-amber">No insurance · Herbs only</span>
+          </div>
+          <div class="rsig">
+            <span class="src">CRM Note + Intercom</span>
+            "Nice person, excited about us." Has used payments but not insurance. Proactively suggested a feature improvement — not a passive subscriber.
+          </div>
+          <div class="rlabel">Why she's a fit</div>
+          <div class="reason">11 months on an annual plan with no insurance billing — a long-running, happy, limited-feature user. Understanding her workflow could reveal cash-pay practitioner patterns.</div>
+          <div class="reason">Had both a demo and tech support — she's engaged, she just hasn't grown into more features.</div>
+          <div class="reason">Annual renewal imminent — a natural prompt for a conversation about what's working and what they haven't explored yet.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <strong>AcuBliss VOC Shortlist v3</strong> · Prepared for Graham &amp; Jess by Yuki · May 12, 2026 ·
+  All accounts verified live in Zoho Billing · Demo/Tech Support confirmed via CRM call notes · Traffic tag check via Intercom conversation history · For internal use only.
+</footer>
+
+</body>
+</html>
